@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@import "@splidejs/splide/css";
+@import "@fontsource-variable/inter";
+
+@theme {
+  --font-plus: "Inter Variable", sans-serif;
+}
